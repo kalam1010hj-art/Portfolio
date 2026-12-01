@@ -340,9 +340,9 @@
 
   padding: 10px;
 
-  background: #15181c;
+  background: #153d72;
 
-  border: 1px solid #30343b;
+  border: 1px solid #f0f1f2;
   border-radius: 12px;
 
   overflow: hidden;
@@ -353,8 +353,8 @@
 }
 
 .projectCard:hover .preview {
-  border-color: #555b65;
-  background: #1b1f24;
+  border-color: #a3d430;
+  background: #3950e2;
 }
 
 
